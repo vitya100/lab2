@@ -21,5 +21,4 @@ jobs:
           python-version: '3.12'
 
       - name: Run unit tests
-        working-directory: lab2
         run: python -m unittest test_figures -v
